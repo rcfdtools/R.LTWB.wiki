@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../R.GISPython/.idea/R.GISPython.iml" filepath="$PROJECT_DIR$/../R.GISPython/.idea/R.GISPython.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../R.GISPython.wiki/.idea/R.GISPython.wiki.iml" filepath="$PROJECT_DIR$/../R.GISPython.wiki/.idea/R.GISPython.wiki.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../R.LTWB/.idea/R.LTWB.iml" filepath="$PROJECT_DIR$/../R.LTWB/.idea/R.LTWB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/R.LTWB.wiki.iml" filepath="$PROJECT_DIR$/.idea/R.LTWB.wiki.iml" />
+    </modules>
+  </component>
+</project>
