@@ -1,5 +1,6 @@
 Esta carpeta contiene documentos, artículos y enlaces de referencia relacionados con el contenido general de este repositorio. Dentro de cada actividad pueden existir carpetas de referencias específicas.
 
+> Consulta [Aquí](https://github.com/rcfdtools/R.LTWB/tree/main/.refs) los documentos de uso libre descargados e incluídos en este repositorio.
 
 ### Hidrología & SIG
 
@@ -41,5 +42,3 @@ Se recomienda revisar y validar a detalle los contenidos, modelos, datos y metod
 * [ArcPy - Evapotranspiracion Real Metodo de Turc - ETP](https://www.youtube.com/watch?v=Q5amoxRNZj0)
 * [Balance Hidrico Superficial Thornthwaite y Hargreaves](https://www.youtube.com/watch?v=a9DwqZESK68)
 	
-
-> Consulta [Aquí](https://github.com/rcfdtools/R.LTWB/tree/main/.refs) los documentos de uso libre descargados e incluídos en este repositorio.
