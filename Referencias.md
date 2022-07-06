@@ -9,7 +9,7 @@
 * [Hydro teaching resources](https://github.com/LaurelOak/hydro-teaching-resources)
 * [Python For Hydrology and Hydrogeology](https://github.com/AustralianWaterSchool/PythonForHydrologyAndHydrogeology)
 * [Engineering Hydrology Notebooks](https://github.com/dankovacek/Engineering_Hydrology_Notebooks)
-* [Course work and data analysis – Hydrology Course](https://github.com/bikasbhattarai/Course-work-and-data-analysis)
+* [Course work and data analysis – Hydrology Course - Bikas Chandra Bhattarai, University of Oslo](https://github.com/bikasbhattarai/Course-work-and-data-analysis)
 * [Python in Hydrology](https://github.com/livingworld/Python-in-Hydrology), [Book](https://code.google.com/archive/p/python-in-hydrology/downloads)
 * [Remote sensing hydro](https://github.com/rg-smith/remote-sensing-hydro)
 
