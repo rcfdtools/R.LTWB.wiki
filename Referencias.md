@@ -1,0 +1,31 @@
+### Enlaces generales
+
+* [Excepciones en Python](https://docs.python.org/3/library/exceptions.html)
+* [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/#naming-conventions)
+* [Enlaces y referencias complementarias](https://github.com/rcfdtools/R.GISPython/wiki/Referencias)
+* [Elevation Modeling - the differences between DTM, DSM & DEM](https://support.plexearth.com/hc/en-us/articles/4642425453201-Elevation-Modeling-the-differences-between-DTM-DSM-DEM#:~:text=The%20main%20difference%20between%20the,features%20on%20the%20earth's%20surface.) 
+* [PyETo is a Python library for calculating reference crop evapotranspiration (ETo)](https://github.com/woodcrafty/PyETo)
+* [METRIC was developed for estimating evapotranspiration from landsat imagery and weather station data](https://github.com/NASA-DEVELOP/METRIC)
+* [Pysheds - Simple and fast watershed delineation in python](https://github.com/mdbartos/pysheds)
+* [pysteps - Python framework for short-term ensemble prediction systems](https://github.com/pySTEPS/pysteps)
+* [Hydro teaching resources](https://github.com/LaurelOak/hydro-teaching-resources)
+* [Python For Hydrology and Hydrogeology](https://github.com/AustralianWaterSchool/PythonForHydrologyAndHydrogeology)
+* [Engineering Hydrology Notebooks](https://github.com/dankovacek/Engineering_Hydrology_Notebooks)
+* [Course work and data analysis – Hydrology Course](https://github.com/bikasbhattarai/Course-work-and-data-analysis)
+* [Python in Hydrology](https://github.com/livingworld/Python-in-Hydrology), [Book](https://code.google.com/archive/p/python-in-hydrology/downloads)
+* [Remote sensing hydro](https://github.com/rg-smith/remote-sensing-hydro)
+
+
+### Librerías
+
+* [Pandas.pydata.org](https://pandas.pydata.org/)
+* [NumPy.org](https://pandas.pydata.org/)
+* [matplotlib.org](https://matplotlib.org/)
+* [pypi.org](https://pypi.org/)
+* [rasterio](https://pypi.org/project/rasterio/)
+* [Beautiful - pulling data out of HTML and XML files](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+ 
+
+### Diagramación
+
+* [drawio](https://app.diagrams.net/)
