@@ -13,7 +13,7 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 * [Python For Hydrology and Hydrogeology](https://github.com/AustralianWaterSchool/PythonForHydrologyAndHydrogeology)
 * [Engineering Hydrology Notebooks](https://github.com/dankovacek/Engineering_Hydrology_Notebooks)
 * [Course work and data analysis – Hydrology Course - Bikas Chandra Bhattarai, University of Oslo](https://github.com/bikasbhattarai/Course-work-and-data-analysis)
-* Python in Hydrology by Mr. Sat Kumar Tomer: [GitHub, ](https://github.com/livingworld/Python-in-Hydrology), [Google Code, ](https://code.google.com/archive/p/python-in-hydrology/downloads)[Local .pdf](https://github.com/rcfdtools/R.LTWB/blob/main/.refs/book_0.1.0.pdf)
+* Python in Hydrology by Mr. Sat Kumar Tomer: [GitHub, ](https://github.com/livingworld/Python-in-Hydrology) [Google Code, ](https://code.google.com/archive/p/python-in-hydrology/downloads)[.pdf](https://github.com/rcfdtools/R.LTWB/blob/main/.refs/book_0.1.0.pdf)
 * [Remote sensing hydro](https://github.com/rg-smith/remote-sensing-hydro)
 
 
