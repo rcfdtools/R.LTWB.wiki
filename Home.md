@@ -4,7 +4,7 @@
   <br><b>Balance hidrológico de largo plazo para estimación de caudales medios usando SIG.</b><br>Long-term water balance by r.cfdtools@gmail.com<br><br>  
 </div>
 
-Es este curso aprenderá a generar grillas de caudales medios acumulados distribuidos de largo plazo y grillas de isorendimientos medios a partir de modelos de terreno y de grillas interpoladas de precipitación media y evaporación real utilizando sistemas de información geográfica.   En la sección 4 crearemos los mapas continuos interpolados de las diferentes variables requeridas y fenómenos asociados. En la sección 5 ejecutaremos el balance hidrológico distribuído, identificaremos los puntos para lectura de caudales medios y áreas de aportación, realizaremos el mapa de isorendimientos y un balance a partir de cuencas ya delimitadas. En la sección 6 implementaremos modeladores de procesos y scripts para automatizar algunas de las actividades desarrolladas a lo largo del curso. Para finalizar, en la sección 7 implementaremos modelos de pronóstico para evaluar el posible comportamiento futuro de las variables climatológicas utilizadas y su implicación en el balance.
+Es este curso aprenderá a generar grillas de caudales medios acumulados distribuidos de largo plazo y grillas de isorendimientos medios a partir de modelos de terreno y de grillas interpoladas de precipitación media y evaporación real utilizando sistemas de información geográfica.     En la sección 6 implementaremos modeladores de procesos y scripts para automatizar algunas de las actividades desarrolladas a lo largo del curso. Para finalizar, en la sección 7 implementaremos modelos de pronóstico para evaluar el posible comportamiento futuro de las variables climatológicas utilizadas y su implicación en el balance.
 
 
 ## Sección 1 - Introducción y fundamentos
@@ -22,7 +22,7 @@ Es este curso aprenderá a generar grillas de caudales medios acumulados distrib
 
 ## Sección 2 - Descarga y procesamiento de modelos digitales de elevación
 
-En esta sección realizaremos la descarga y procesamiento de diferentes tipos de modelos digitales de elevación, incluído el reacondicionamiento o ajuste a partir del incizamiento de vectores de drenaje.
+En esta sección realizaremos la descarga y procesamiento de diferentes tipos de modelos digitales de elevación, incluido el reacondicionamiento o ajuste a partir del incizamiento de vectores de drenaje.
 
 | Microcontenido | Alcance |
 |---|---|
@@ -53,6 +53,32 @@ En esta sección se obtienen, procesan y analizan los datos hidroclimatológicos
 | Completado y extendido de series | Este procedimiento se realiza a partir de la generación de datos sintéticos utilizando diferentes métodos estadísticos y espaciales y busca la conformación de series homogéneas y continuas para las diferentes variables en estudio. |
 | Correlación de datos terrestres vs. datos remotos | A partir de la información recopilada y validada para la red estaciones a utilizar en la zona de estudio y la conformación de series a partir de datos satelitales en las localizaciones específicas de la red, se correlacionan estos datos para evaluar si existe correspondencia y homogeneidad entre los datos terrestres y los obtenidos mediante sensores remotos. |
 | Análisis de cambio climático y segmentación de series | En esta actividad se realiza la identificación de años asociados a fenómenos climatológicos de Niño, Niña y Neutro; luego se estiman los estadísticos medios multianuales para cada fenómeno y se realiza la segmentación de las series para estudiar de forma compuesta la incidencia del cambio climático en diferentes épocas. |
+
+
+## Sección 4 - Análisis espacial de variables climatológicas
+
+Durante el proceso de conformación de información para el desarrollo del balance hidrológico, es necesaria la construcción de mapas continuos que representen espacialmente el comportamiento de las diferentes variables requeridas a nivel multianual. En la sección 4 crearemos los mapas continuos interpolados de las diferentes variables requeridas y fenómenos asociados.
+
+| Microcontenido | Alcance |
+|---|---|
+| Interpolación espacial de variables climatológicas | En los procesos de interpolación de variables climatológicas y partir de la localización de estaciones terrestres para los fenómenos asociados a cambio climático, se generan diferentes mapas continuos que permitirán obtener caudales medios de datos compuestos, neutros y para fenómenos extremos de Niña y Niño. |
+| Mapa de evapotranspiración potencial - ETP | En esta actividad se evalúan las series terrestres de evaporación potencial obtenidas a partir de estaciones terrestres y se crean mapas interpolados a partir de métodos de regionalización como Cenicafé. Si bien, durante los procesos de recolección y análisis de información a partir de estaciones se obtienen series de evapotranspiración potencial, generalmente el número de estaciones y su localización no son suficientes para generar un mapa que cubra la totalidad de la zona de estudio. |
+| Mapa de evapotranspiración real - ETR | En esta actividad se presentan diferentes metodologías para la obtención de mapas de evapotranspiración real a partir de métodos de regionalización tales como Budyco, Turc y Dekop |
+
+
+## Sección 5 - Balance hidrológico de largo plazo - LTWB
+
+En esta sección ejecutaremos el balance hidrológico distribuído, identificaremos los puntos para lectura de caudales medios y áreas de aportación, realizaremos el mapa de isorendimientos y un balance a partir de cuencas ya delimitadas.
+
+| Microcontenido | Alcance |
+|---|---|
+| Balance distribuido usando SIG | Los balances hidrológicos de largo plazo pueden ser realizados en SIG a través de herramientas de acumulación de flujo. Para cada una de las celdas del mapa de direcciones de flujo o FDR, se calcula el número de celdas de drenaje convergentes a las cuales se les puede acumular el valor del potencial de escurrimiento de cada celda obtenido a partir de los valores de precipitación media y evapotranspiración real. |
+| Localización de puntos para lectura de caudales y áreas de aportación | Luego de la obtención de los mapas continuos de caudales medios de largo plazo para los diferentes fenómenos climatológicos estudiados, es necesaria la lectura de valores discretos de caudal y número de celdas acumuladas en diferentes localizaciones de la red de drenaje, tales como, puntos unión y puntos de interés como captaciones, vertimientos o concesiones. |
+| Obtención de caudales y áreas de aportación por puntos de localización | Una vez construida la red de puntos de lectura, se procede a realizar la estadística zonal o la extracción de valores de mapas ráster a nodos para la obtención de los caudales y celdas acumuladas para el cálculo de áreas de aportación. |
+| Cálculo y creación del mapa de isorendimiento medio | Utilizando los valores de caudal medio y área obtenida para los diferentes puntos de interés de la red de drenaje, se construye el mapa de isorendimientos medios y una función de regresión que permite estimar los caudales en función del área de aportación requerida aplicable a la zona de estudio. |
+| Balance hidrológico a partir de cuencas delimitadas | Cuando existen zonas delimitadas a partir de polígonos tales como cuencas hidrográficas, es posible estimar manualmente mediante estadísticos zonales, el balance hidrológico a partir de los valores de precipitación media y evapotranspiración real. |
+
+
 
 
 ## Enlaces de interés
