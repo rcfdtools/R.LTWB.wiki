@@ -42,3 +42,4 @@ Se recomienda revisar y validar a detalle los contenidos, modelos, datos y metod
 * [ArcPy - Evapotranspiracion Real Metodo de Turc - ETP](https://www.youtube.com/watch?v=Q5amoxRNZj0)
 * [Balance Hidrico Superficial Thornthwaite y Hargreaves](https://www.youtube.com/watch?v=a9DwqZESK68)
 	
+$$a+b=c$$
