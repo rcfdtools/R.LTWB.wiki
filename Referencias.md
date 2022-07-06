@@ -32,7 +32,7 @@
 
 
 ### Referencias en video  
-Se recomienda revisar y validar a detalle los contenidos, modelos, datos y metodologías presentados en las siguientes referencias en video que no han sido desarrolladas por [r.cfdtools](https://github.com/rcfdtools) y que se citan únicamente como referencia académica.
+Se recomienda revisar y validar a detalle los contenidos, modelos, datos y metodologías presentados en las siguientes referencias en video que no han sido desarrolladas por [r.cfdtools](https://github.com/rcfdtools) y que se citan únicamente con propósito académico.
 
 * [Cálculo de la evapotranspiración usando el método de la FAO-56 Penman-Monteith](https://www.youtube.com/watch?v=p4AqIbWmI6o)
 * [ArcPy - Evapotranspiracion Real Metodo de Turc - ETP](https://www.youtube.com/watch?v=Q5amoxRNZj0)
