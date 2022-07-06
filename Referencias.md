@@ -41,5 +41,4 @@ Se recomienda revisar y validar a detalle los contenidos, modelos, datos y metod
 * [Cálculo de la evapotranspiración usando el método de la FAO-56 Penman-Monteith](https://www.youtube.com/watch?v=p4AqIbWmI6o)
 * [ArcPy - Evapotranspiracion Real Metodo de Turc - ETP](https://www.youtube.com/watch?v=Q5amoxRNZj0)
 * [Balance Hidrico Superficial Thornthwaite y Hargreaves](https://www.youtube.com/watch?v=a9DwqZESK68)
-	
-$$a+b=c$$
+
