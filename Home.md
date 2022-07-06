@@ -107,5 +107,5 @@ Para finalizar, en esta sección implementaremos modelos de pronóstico para eva
 * [HEC-HMS](https://www.hec.usace.army.mil/software/hec-hms/)
 * [IDEAM - Descarga de datos hidroclimatológicos de Colombia](http://dhime.ideam.gov.co/atencionciudadano/)
 * [Python.org](https://www.python.org/)
-
+* [Enlaces y referencias complementarias](https://github.com/rcfdtools/R.LTWB/wiki/Referencias)
 

@@ -1,8 +1,6 @@
-### Enlaces generales
+### Hidrología & SIG
 
-* [Excepciones en Python](https://docs.python.org/3/library/exceptions.html)
-* [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/#naming-conventions)
-* [Enlaces y referencias complementarias](https://github.com/rcfdtools/R.GISPython/wiki/Referencias)
+* [Open Source Python Packages in Hydrology](https://github.com/raoulcollenteur/Python-Hydrology-Tools)
 * [Elevation Modeling - the differences between DTM, DSM & DEM](https://support.plexearth.com/hc/en-us/articles/4642425453201-Elevation-Modeling-the-differences-between-DTM-DSM-DEM#:~:text=The%20main%20difference%20between%20the,features%20on%20the%20earth's%20surface.) 
 * [PyETo is a Python library for calculating reference crop evapotranspiration (ETo)](https://github.com/woodcrafty/PyETo)
 * [METRIC was developed for estimating evapotranspiration from landsat imagery and weather station data](https://github.com/NASA-DEVELOP/METRIC)
@@ -16,8 +14,10 @@
 * [Remote sensing hydro](https://github.com/rg-smith/remote-sensing-hydro)
 
 
-### Librerías
+### Python
 
+* [Excepciones en Python](https://docs.python.org/3/library/exceptions.html)
+* [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/#naming-conventions)
 * [Pandas.pydata.org](https://pandas.pydata.org/)
 * [NumPy.org](https://pandas.pydata.org/)
 * [matplotlib.org](https://matplotlib.org/)
@@ -29,3 +29,13 @@
 ### Diagramación
 
 * [drawio](https://app.diagrams.net/)
+
+
+### Referencias en video  
+Se recomienda revisar y validar a detalle los contenidos, modelos, datos y metodologías presentados en las siguientes referencias en video que no han sido desarrolladas por [r.cfdtools](https://github.com/rcfdtools) y que se citan únicamente como referencia académica.
+
+* [Cálculo de la evapotranspiración usando el método de la FAO-56 Penman-Monteith](https://www.youtube.com/watch?v=p4AqIbWmI6o)
+* [ArcPy - Evapotranspiracion Real Metodo de Turc - ETP](https://www.youtube.com/watch?v=Q5amoxRNZj0)
+* [Balance Hidrico Superficial Thornthwaite y Hargreaves](https://www.youtube.com/watch?v=a9DwqZESK68)
+	
+    
