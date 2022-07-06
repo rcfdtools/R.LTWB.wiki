@@ -16,5 +16,3 @@ Con tu cuenta de usuario y a través de la opción _[Issues](https://github.com/
 
 ### Comparte tus repositorios
 Colabora con este proyecto compartiendo y publicando tus propias herramientas y repositorios. Si dispones de un proyecto propio en GitHub o en otra plataforma de desarrollo colaborativo y está relacionada con el alcance de los temas de R.LTWB, envíanos desde _[Issues](https://github.com/rcfdtools/R.LTWB/issues)_ el link de acceso. Una vez revisemos la funcionalidad y su aplicabilidad dentro del contexto de temas asociados a sistemas de información geográfica - SIG, podremos incluir un enlace directo en este proyecto para que otros estudiantes e investigadores puedan acceder a tús desarrollos. 
-
-...
