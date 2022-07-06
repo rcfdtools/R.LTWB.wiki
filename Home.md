@@ -11,13 +11,13 @@ Es este curso aprenderá a generar grillas de caudales medios acumulados distrib
 
  En esta sección se presenta la introducción y fundamentos generales, el caso de estudio y los requerimientos generales para el desarrollo de las diferentes actividades prácticas.
 
-| Microcontenido | Alcance |
-|---|---|
-| Bienvenida, introducción general y objetivos | En esta primera actividad se presenta una introducción general al curso y se definen los objetivos generales a desarrollar durante las clases y talleres. |
-| ¿Qué es un balance hidrológico de largo plazo – LTWB? | Explicación general de la metodología para la realización de balances hidrológicos e identificación de información base requerida. |
-| Utilidad y campo de aplicación de los LTWB en ingeniería | En esta clase se listan algunas de las aplicaciones generales de los caudales medios de largo plazo en la realización de estudios de ingeniería y estudios ambientales. |
-| Caso de estudio | Definición de la zona de estudio para la aplicación de la metodología y el desarrollo de las diferentes actividades y talleres. |
-| Requerimientos | En esta actividad se listan los requerimientos académicos y computacionales para el desarrollo de las diferentes actividades del curso y se realiza la instalación y configuración de las herramientas requeridas. |
+| Microcontenido | Alcance                                                                                                                                                                                                                                                           |
+|---|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Bienvenida, introducción general y objetivos | En esta primera actividad se presenta una introducción general al curso y se definen los objetivos generales a desarrollar durante las clases y talleres.                                                                                                         |
+| ¿Qué es un balance hidrológico de largo plazo – LTWB? | Explicación general de la metodología para la realización de balances hidrológicos e identificación de información base requerida.                                                                                                                                |
+| Utilidad y campo de aplicación de los LTWB en ingeniería | En esta clase se listan algunas de las aplicaciones generales de los caudales medios de largo plazo en la realización de estudios de ingeniería y estudios ambientales.                                                                                           |
+| Caso de estudio | Definición de la zona de estudio para la aplicación de la metodología y el desarrollo de las diferentes actividades y talleres.                                                                                                                                   |
+| Requerimientos | En esta actividad se listan los requerimientos académicos y computacionales para el desarrollo de las diferentes actividades del curso, se define y crea la estructura de directorios y se realiza la instalación y configuración de las herramientas requeridas. |
 
 
 ## Sección 2 - Descarga y procesamiento de modelos digitales de elevación
