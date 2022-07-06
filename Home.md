@@ -39,7 +39,7 @@ En esta sección realizaremos la descarga y procesamiento de diferentes tipos de
 | Demarcación de drenajes – Stream Definition | A partir de las grillas de celdas de acumulación de flujo se pueden identificar cuáles de ellas pertenecen a una corriente. Para ello se especifica como área de aportación el valor equivalente en suma de celdas a un valor específico, p.ej, 4 km², para lo cual la acumulación de flujo para una celda en particular debe exceder este valor para generar un sistema de drenaje. Es importante considerar que, a menor área de aportación utilizada, mayor será el número de corrientes identificadas.  |
 
 
-## Sección 3 - Descarga, procesamiento y análisis de datos hidroclimatológico
+## Sección 3 - Descarga, procesamiento y análisis de datos hidroclimatológicos
 
 En esta sección se obtienen, procesan y analizan los datos hidroclimatológicos requeridos para el balance y se realiza la segmentación de series por fenómeno climatológico.
 
