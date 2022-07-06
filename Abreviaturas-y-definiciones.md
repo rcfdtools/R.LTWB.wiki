@@ -7,7 +7,6 @@
 | GUI         | Graphical user interface. Interfaz gráfica de usuario.                                                        |
 | WMO         | [World Meteorological Organization.](https://public.wmo.int/en)                                               |
 | OMM         | [Organización Meteorológica Mundial.](https://public.wmo.int/es)                                              |
-| OWM         | [Open Weather Map.](https://openweathermap.org)                                                               |
 | IDEAM       | [Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM](http://www.ideam.gov.co/) de Colombia  |
 | LTWB        | Long-term water balance                                                                                       |
 
