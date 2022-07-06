@@ -1,3 +1,7 @@
+<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default"></script>
+
+Fuente: https://www.iteramos.com/pregunta/66684/como-mostrar-ecuaciones-matematicas-en-el-markdown-de-github-en-generalno-en-el-blog-de-github
+
 Esta carpeta contiene documentos, artículos y enlaces de referencia relacionados con el contenido general de este repositorio. Dentro de cada actividad pueden existir carpetas de referencias específicas.
 
 > Consulta [Aquí](https://github.com/rcfdtools/R.LTWB/tree/main/.refs) los documentos de uso libre descargados e incluídos en este repositorio.
