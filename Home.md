@@ -4,7 +4,7 @@
   <br><b>Balance hidrológico de largo plazo para estimación de caudales medios usando SIG.</b><br>Long-term water balance by r.cfdtools@gmail.com<br><br>  
 </div>
 
-Es este curso aprenderá a generar grillas de caudales medios acumulados distribuidos de largo plazo y grillas de isorendimientos medios a partir de modelos de terreno y de grillas interpoladas de precipitación media y evaporación real utilizando sistemas de información geográfica.     En la sección 6 implementaremos modeladores de procesos y scripts para automatizar algunas de las actividades desarrolladas a lo largo del curso. Para finalizar, en la sección 7 implementaremos modelos de pronóstico para evaluar el posible comportamiento futuro de las variables climatológicas utilizadas y su implicación en el balance.
+Es este curso aprenderá a generar grillas de caudales medios acumulados distribuidos de largo plazo y grillas de isorendimientos medios a partir de modelos de terreno y de grillas interpoladas de precipitación media y evaporación real utilizando sistemas de información geográfica.
 
 
 ## Sección 1 - Introducción y fundamentos
@@ -63,7 +63,7 @@ Durante el proceso de conformación de información para el desarrollo del balan
 |---|---|
 | Interpolación espacial de variables climatológicas | En los procesos de interpolación de variables climatológicas y partir de la localización de estaciones terrestres para los fenómenos asociados a cambio climático, se generan diferentes mapas continuos que permitirán obtener caudales medios de datos compuestos, neutros y para fenómenos extremos de Niña y Niño. |
 | Mapa de evapotranspiración potencial - ETP | En esta actividad se evalúan las series terrestres de evaporación potencial obtenidas a partir de estaciones terrestres y se crean mapas interpolados a partir de métodos de regionalización como Cenicafé. Si bien, durante los procesos de recolección y análisis de información a partir de estaciones se obtienen series de evapotranspiración potencial, generalmente el número de estaciones y su localización no son suficientes para generar un mapa que cubra la totalidad de la zona de estudio. |
-| Mapa de evapotranspiración real - ETR | En esta actividad se presentan diferentes metodologías para la obtención de mapas de evapotranspiración real a partir de métodos de regionalización tales como Budyco, Turc y Dekop |
+| Mapa de evapotranspiración real - ETR | En esta actividad se presentan diferentes metodologías para la obtención de mapas de evapotranspiración real a partir de métodos de regionalización como Budyco, Turc y Dekop |
 
 
 ## Sección 5 - Balance hidrológico de largo plazo - LTWB
@@ -73,12 +73,30 @@ En esta sección ejecutaremos el balance hidrológico distribuído, identificare
 | Microcontenido | Alcance |
 |---|---|
 | Balance distribuido usando SIG | Los balances hidrológicos de largo plazo pueden ser realizados en SIG a través de herramientas de acumulación de flujo. Para cada una de las celdas del mapa de direcciones de flujo o FDR, se calcula el número de celdas de drenaje convergentes a las cuales se les puede acumular el valor del potencial de escurrimiento de cada celda obtenido a partir de los valores de precipitación media y evapotranspiración real. |
-| Localización de puntos para lectura de caudales y áreas de aportación | Luego de la obtención de los mapas continuos de caudales medios de largo plazo para los diferentes fenómenos climatológicos estudiados, es necesaria la lectura de valores discretos de caudal y número de celdas acumuladas en diferentes localizaciones de la red de drenaje, tales como, puntos unión y puntos de interés como captaciones, vertimientos o concesiones. |
+| Localización de puntos para lectura de caudales y áreas de aportación | Luego de la obtención de los mapas continuos de caudales medios de largo plazo para los diferentes fenómenos climatológicos estudiados, es necesaria la lectura de valores discretos de caudal y número de celdas acumuladas en diferentes localizaciones de la red de drenaje, tales como puntos unión y puntos de interés como captaciones, vertimientos o concesiones. |
 | Obtención de caudales y áreas de aportación por puntos de localización | Una vez construida la red de puntos de lectura, se procede a realizar la estadística zonal o la extracción de valores de mapas ráster a nodos para la obtención de los caudales y celdas acumuladas para el cálculo de áreas de aportación. |
 | Cálculo y creación del mapa de isorendimiento medio | Utilizando los valores de caudal medio y área obtenida para los diferentes puntos de interés de la red de drenaje, se construye el mapa de isorendimientos medios y una función de regresión que permite estimar los caudales en función del área de aportación requerida aplicable a la zona de estudio. |
-| Balance hidrológico a partir de cuencas delimitadas | Cuando existen zonas delimitadas a partir de polígonos tales como cuencas hidrográficas, es posible estimar manualmente mediante estadísticos zonales, el balance hidrológico a partir de los valores de precipitación media y evapotranspiración real. |
+| Balance hidrológico a partir de cuencas delimitadas | Cuando existen zonas delimitadas a partir de polígonos como cuencas hidrográficas, es posible estimar manualmente mediante estadísticos zonales, el balance hidrológico a partir de los valores de precipitación media y evapotranspiración real. |
 
 
+## Sección 6 - Automatización de procesos geográficos
+
+En esta sección implementaremos modeladores de procesos y scripts para automatizar algunas de las actividades desarrolladas a lo largo del curso que facilitaran su replicación a otros casos de estudio o a proyectos particulares.
+
+| Microcontenido | Alcance |
+|---|---|
+| Automatización de procesos geográficos | Luego de la ejecución de diferentes geo-procesos durante el desarrollo del balance hidrológico, se pueden identificar diferentes etapas que pueden ser automatizadas mediante modeladores de procesos, simplificando su aplicación en otros casos de estudio. |
+| Automatización usando Python | Los procesos de descarga de información, análisis de series, aplicación de algoritmos para identificación de valores atípicos, completado o imputación, extensión de series y análisis estadístico descriptivo, puede ser automatizado a través de la implementación de scripts en Python. |
+
+
+## Sección 7 - Modelos de pronóstico
+
+Para finalizar, en esta sección implementaremos modelos de pronóstico para evaluar el posible comportamiento futuro de las variables climatológicas utilizadas y su implicación en el balance.
+
+| Microcontenido | Alcance |
+|---|---|
+| Modelos de correlación lineal múltiple | A través del conocimiento adquirido en los diferentes procesos realizados para la obtención de los mapas de balance y el estudio de las series utilizadas, se puede evidenciar la correlación entre las variables y los fenómenos evaluados, permitiendo entender su dinámica para la implementación de un modelo de pronóstico. |
+| Modelos de inteligencia artificial | Utilizando técnicas de inteligencia artificial para el análisis de series, implementar modelos que permitan realizar el pronóstico de las variables estudiadas para su posterior utilización en la realización de balances hidrológicos. |
 
 
 
