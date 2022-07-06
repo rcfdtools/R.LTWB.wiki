@@ -4,7 +4,8 @@
   <br><b>Balance hidrológico de largo plazo para estimación de caudales medios usando SIG.</b><br>Long-term water balance by r.cfdtools@gmail.com<br><br>  
 </div>
 
-Es este curso aprenderá a generar grillas de caudales medios acumulados distribuidos de largo plazo y grillas de isorendimientos medios a partir de modelos de terreno y de grillas interpoladas de precipitación media y evaporación real utilizando sistemas de información geográfica.  En la sección 3 se obtienen, procesan y analizan los datos hidroclimatológicos requeridos para el balance y se realiza la segmentación de series por fenómeno climatológico. En la sección 4 crearemos los mapas continuos interpolados de las diferentes variables requeridas y fenómenos asociados. En la sección 5 ejecutaremos el balance hidrológico distribuído, identificaremos los puntos para lectura de caudales medios y áreas de aportación, realizaremos el mapa de isorendimientos y un balance a partir de cuencas ya delimitadas. En la sección 6 implementaremos modeladores de procesos y scripts para automatizar algunas de las actividades desarrolladas a lo largo del curso. Para finalizar, en la sección 7 implementaremos modelos de pronóstico para evaluar el posible comportamiento futuro de las variables climatológicas utilizadas y su implicación en el balance.
+Es este curso aprenderá a generar grillas de caudales medios acumulados distribuidos de largo plazo y grillas de isorendimientos medios a partir de modelos de terreno y de grillas interpoladas de precipitación media y evaporación real utilizando sistemas de información geográfica.   En la sección 4 crearemos los mapas continuos interpolados de las diferentes variables requeridas y fenómenos asociados. En la sección 5 ejecutaremos el balance hidrológico distribuído, identificaremos los puntos para lectura de caudales medios y áreas de aportación, realizaremos el mapa de isorendimientos y un balance a partir de cuencas ya delimitadas. En la sección 6 implementaremos modeladores de procesos y scripts para automatizar algunas de las actividades desarrolladas a lo largo del curso. Para finalizar, en la sección 7 implementaremos modelos de pronóstico para evaluar el posible comportamiento futuro de las variables climatológicas utilizadas y su implicación en el balance.
+
 
 ## Sección 1 - Introducción y fundamentos
 
@@ -17,6 +18,7 @@ Es este curso aprenderá a generar grillas de caudales medios acumulados distrib
 | Utilidad y campo de aplicación de los LTWB en ingeniería | En esta clase se listan algunas de las aplicaciones generales de los caudales medios de largo plazo en la realización de estudios de ingeniería y estudios ambientales. |
 | Caso de estudio | Definición de la zona de estudio para la aplicación de la metodología y el desarrollo de las diferentes actividades y talleres. |
 | Requerimientos | En esta actividad se listan los requerimientos académicos y computacionales para el desarrollo de las diferentes actividades del curso y se realiza la instalación y configuración de las herramientas requeridas. |
+
 
 ## Sección 2 - Descarga y procesamiento de modelos digitales de elevación
 
@@ -35,6 +37,22 @@ En esta sección realizaremos la descarga y procesamiento de diferentes tipos de
 | Relleno de sumideros – Fill Sinks – FIL | Cuando una celda se encuentra rodeada por celdas de mayor elevación la escorrentía es almacenada y no fluye, este procedimiento eleva estas celdas, utilizando como referencia los valores de altura en celdas laterales, garantizando que las celdas de la superficie del terreno drenen hacia una localización más baja. |
 | Direcciones de Flujo – Flow Direction – FDR y Acumulación de Flujo - FAC | Esta grilla define la dirección de la máxima pendiente del terreno para cada celda utilizando el modelo FIL posteriormente reacondicionado y nombrado como AgreeDEM. Esta capa es utilizada para a través del algoritmo de acumulación, crear el mapa discreto de acumulación de celdas que convergen a una celda más baja. |
 | Demarcación de drenajes – Stream Definition | A partir de las grillas de celdas de acumulación de flujo se pueden identificar cuáles de ellas pertenecen a una corriente. Para ello se especifica como área de aportación el valor equivalente en suma de celdas a un valor específico, p.ej, 4 km², para lo cual la acumulación de flujo para una celda en particular debe exceder este valor para generar un sistema de drenaje. Es importante considerar que, a menor área de aportación utilizada, mayor será el número de corrientes identificadas.  |
+
+
+## Sección 3 - Descarga, procesamiento y análisis de datos hidroclimatológico
+
+En esta sección se obtienen, procesan y analizan los datos hidroclimatológicos requeridos para el balance y se realiza la segmentación de series por fenómeno climatológico.
+
+| Microcontenido | Alcance |
+|---|---|
+| Descarga de catálogo de estaciones, zonas hidrográficas y definición de extensión espacial | Luego de la definición del caso de estudio realizada en la Sección 1, es necesario identificar la red de estaciones terrestres que serán utilizadas para el estudio de las diferentes variables en estudio. |
+| Obtención de series de datos discretos climatológicos de estaciones terrestres | Para la creación de los mapas requeridos para la realización del balance hidrológico, es necesario identificar y seleccionar el conjunto de estaciones que serán utilizadas para obtener las series de valores discretos de precipitación diaria total, temperatura y evaporación potencial. |
+| Obtención de series de datos discretos climatológicos satelitales | Para la validación o el contraste de información terrestre se pueden obtener datos satelitales de precipitación diaria total, temperatura y evapotranspiración sobre las localizaciones específicas de la red climatológica utilizada. |
+| Representación gráfica de series | Durante el proceso de revisión, validación y comprensión de los datos, es necesario utilizar diferentes técnicas gráficas que permitan identificar discontinuidades, cambios en el comportamiento temporal y en general revisar los paramétricos de cada serie. |
+| Identificación y marcación de datos atípicos - outliers | En esta actividad se obtienen los parámetros estadísticos de cada variable climatológica, se identifican y marcan los datos atípicos que luego serán ajustados o reemplazados por valores sintéticos obtenidos a través de métodos de completado o imputación. |
+| Completado y extendido de series | Este procedimiento se realiza a partir de la generación de datos sintéticos utilizando diferentes métodos estadísticos y espaciales y busca la conformación de series homogéneas y continuas para las diferentes variables en estudio. |
+| Correlación de datos terrestres vs. datos remotos | A partir de la información recopilada y validada para la red estaciones a utilizar en la zona de estudio y la conformación de series a partir de datos satelitales en las localizaciones específicas de la red, se correlacionan estos datos para evaluar si existe correspondencia y homogeneidad entre los datos terrestres y los obtenidos mediante sensores remotos. |
+| Análisis de cambio climático y segmentación de series | En esta actividad se realiza la identificación de años asociados a fenómenos climatológicos de Niño, Niña y Neutro; luego se estiman los estadísticos medios multianuales para cada fenómeno y se realiza la segmentación de las series para estudiar de forma compuesta la incidencia del cambio climático en diferentes épocas. |
 
 
 ## Enlaces de interés
