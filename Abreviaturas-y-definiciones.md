@@ -9,14 +9,14 @@
 | OMM         | [Organización Meteorológica Mundial.](https://public.wmo.int/es)                                             |
 | IDEAM       | [Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM](http://www.ideam.gov.co/) de Colombia |
 | LTWB        | Long-term water balance                                                                                      |
-| DEM         | Digital elevation model. Modelo digital de elevación.                                                       |
+| DEM         | Digital elevation model. Modelo digital de elevación.                                                        |
 | CRS         | Coordinate reference system.                                                                                 |
-
+| ASTER       | Advanced Spaceborne Thermal Emission and Reflection Radiometer                                               |
 
 
 ### Definiciones
 
-| Definición | Descripción                |
-|------------|----------------------------|
-| Standalone | Instalación independiente. |
-| Datum      |  |
+| Definición                                             | Descripción                                                                                                                          |
+|--------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| Standalone                                             | Instalación independiente.                                                                                                           |
+| [Datum](https://en.wikipedia.org/wiki/Geodetic_datum)  | Un sistema de referencia geodésico es un recurso matemático que permite asignar coordenadas a puntos sobre la superficie terrestre.  |
