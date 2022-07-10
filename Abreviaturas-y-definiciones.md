@@ -9,7 +9,7 @@
 | OMM         | [Organización Meteorológica Mundial.](https://public.wmo.int/es)                                             |
 | IDEAM       | [Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM](http://www.ideam.gov.co/) de Colombia |
 | LTWB        | Long-term water balance                                                                                      |
-| DEM         | Digital elevartion model. Modelo digital de elevación.                                                       |
+| DEM         | Digital elevation model. Modelo digital de elevación.                                                       |
 | CRS         | Coordinate reference system.                                                                                 |
 
 
