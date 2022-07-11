@@ -15,6 +15,7 @@
 | ALOS        |                                                                                                              |
 | PALSAR      |                                                                                                              |
 | LIDAR       |                                                                                                              |
+| EPSG        | [Geodetic Parameter Dataset](https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset)                                                                                                             |
 
 
 ### Definiciones
