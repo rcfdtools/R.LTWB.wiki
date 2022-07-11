@@ -12,6 +12,9 @@
 | DEM         | Digital elevation model. Modelo digital de elevación.                                                        |
 | CRS         | Coordinate reference system.                                                                                 |
 | ASTER       | Advanced Spaceborne Thermal Emission and Reflection Radiometer                                               |
+| ALOS        |                                                                                                              |
+| PALSAR      |                                                                                                              |
+| LIDAR       |                                                                                                              |
 
 
 ### Definiciones
