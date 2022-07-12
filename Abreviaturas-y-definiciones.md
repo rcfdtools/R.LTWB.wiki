@@ -15,7 +15,9 @@
 | ALOS        |                                                                                                              |
 | PALSAR      |                                                                                                              |
 | LIDAR       |                                                                                                              |
-| EPSG        | [Geodetic Parameter Dataset](https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset)                                                                                                             |
+| EPSG        | [Geodetic Parameter Dataset](https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset)                  |
+| SIG         | Sistema de información geográfica                                                                            |
+| GIS         | Geographical information system                                                                              |
 
 
 ### Definiciones
