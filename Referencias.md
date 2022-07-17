@@ -20,6 +20,11 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 * https://github.com/openmeteo
 
 
+### Datos climatológicos
+
+* https://crudata.uea.ac.uk/cru/data/hrg/
+
+
 ### Python
 
 * [Excepciones en Python](https://docs.python.org/3/library/exceptions.html)
