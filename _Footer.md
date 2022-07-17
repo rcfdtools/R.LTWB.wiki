@@ -16,4 +16,4 @@ Para compatibilidad completa de las rutas utilizadas en los scripts y herramient
 Balance hidrológico de largo plazo para estimación de caudales medios usando SIG.  
 Long-term water balance by r.cfdtools@gmail.com
 
-_¡Encontraste útil este microcontenido!, apoya su difusión marcando este repositorio con una ⭐._
+_¡Encontraste útil este microcontenido!, apoya su difusión marcando este repositorio con una ⭐ o síguenos dando clic en el botón Follow de [r.cfdtools](https://github.com/rcfdtools) en GitHub._
