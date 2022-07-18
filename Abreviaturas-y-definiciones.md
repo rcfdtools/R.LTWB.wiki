@@ -2,9 +2,9 @@
 
 | Abreviatura | Significado                                                                                                                                                          |
 |-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SO, OS      | Sistema operativo.                                                                                                                                                   |
-| CMD         | Command o intérprete de comandos del SO.                                                                                                                             |
-| GUI         | Graphical user interface. Interfaz gráfica de usuario.                                                                                                               |
+| SO, OS      | [Sistema operativo.](https://en.wikipedia.org/wiki/Operating_system)                                                                                                 |
+| CMD         | [Command o intérprete de comandos del SO.   ](https://en.wikipedia.org/wiki/Cmd.exe)                                                                                 |
+| GUI         | [Graphical user interface. Interfaz gráfica de usuario. ](https://en.wikipedia.org/wiki/Graphical_user_interface)                                                    |
 | WMO         | [World Meteorological Organization.](https://public.wmo.int/en)                                                                                                      |
 | OMM         | [Organización Meteorológica Mundial.](https://public.wmo.int/es)                                                                                                     |
 | IDEAM       | [Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM](http://www.ideam.gov.co/) de Colombia                                                         |
@@ -22,10 +22,10 @@
 
 ### Definiciones
 
-| Definición                                             | Descripción                                                                                                                          |
-|--------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| Standalone                                             | Instalación independiente.                                                                                                           |
-| [Datum](https://en.wikipedia.org/wiki/Geodetic_datum)  | Un sistema de referencia geodésico es un recurso matemático que permite asignar coordenadas a puntos sobre la superficie terrestre.  |
+| Definición                                                       | Descripción                                                                                                                          |
+|------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| [Standalone](https://en.wikipedia.org/wiki/Standalone_software)  | Instalación independiente.                                                                                                           |
+| [Datum](https://en.wikipedia.org/wiki/Geodetic_datum)            | Un sistema de referencia geodésico es un recurso matemático que permite asignar coordenadas a puntos sobre la superficie terrestre.  |
 
 
 ### Extensiones y tipos de archivos
