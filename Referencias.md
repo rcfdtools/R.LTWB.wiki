@@ -18,6 +18,8 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 * [Remote sensing hydro](https://github.com/rg-smith/remote-sensing-hydro)
 * [Hydrognomon - A free software application for the analysis and processing of hydrological time series](https://github.com/openmeteo/hydrognomon/releases)
 * https://github.com/openmeteo
+* https://github.com/johannesuhl/cru_data_processing
+* https://github.com/johannesuhl/netcdf2mp4
 
 
 ### Datos climatológicos
