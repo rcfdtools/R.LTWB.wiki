@@ -1,23 +1,23 @@
 ### Abreviaturas
 
-| Abreviatura | Significado                                                                                                  |
-|-------------|--------------------------------------------------------------------------------------------------------------|
-| SO, OS      | Sistema operativo.                                                                                           |
-| CMD         | Command o intérprete de comandos del SO.                                                                     |
-| GUI         | Graphical user interface. Interfaz gráfica de usuario.                                                       |
-| WMO         | [World Meteorological Organization.](https://public.wmo.int/en)                                              |
-| OMM         | [Organización Meteorológica Mundial.](https://public.wmo.int/es)                                             |
-| IDEAM       | [Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM](http://www.ideam.gov.co/) de Colombia |
-| LTWB        | Long-term water balance                                                                                      |
-| DEM         | Digital elevation model. Modelo digital de elevación.                                                        |
-| CRS         | Coordinate reference system.                                                                                 |
-| ASTER       | Advanced Spaceborne Thermal Emission and Reflection Radiometer                                               |
-| ALOS        |                                                                                                              |
-| PALSAR      |                                                                                                              |
-| LIDAR       |                                                                                                              |
-| EPSG        | [Geodetic Parameter Dataset](https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset)                  |
-| SIG         | Sistema de información geográfica                                                                            |
-| GIS         | Geographical information system                                                                              |
+| Abreviatura | Significado                                                                                                       |
+|-------------|-------------------------------------------------------------------------------------------------------------------|
+| SO, OS      | Sistema operativo.                                                                                                |
+| CMD         | Command o intérprete de comandos del SO.                                                                          |
+| GUI         | Graphical user interface. Interfaz gráfica de usuario.                                                            |
+| WMO         | [World Meteorological Organization.](https://public.wmo.int/en)                                                   |
+| OMM         | [Organización Meteorológica Mundial.](https://public.wmo.int/es)                                                  |
+| IDEAM       | [Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM](http://www.ideam.gov.co/) de Colombia      |
+| LTWB        | Long-term water balance                                                                                           |
+| DEM         | Digital elevation model. Modelo digital de elevación.                                                             |
+| CRS         | Coordinate reference system.                                                                                      |
+| ASTER       | Advanced Spaceborne Thermal Emission and Reflection Radiometer                                                    |
+| ALOS        | [Advanced Land Observing Satellite](https://asf.alaska.edu/data-sets/sar-data-sets/alos-palsar/)                  |
+| PALSAR      | [Phased Array type L-band Synthetic Aperture Radar ](https://asf.alaska.edu/data-sets/sar-data-sets/alos-palsar/) |
+| LIDAR       | [Light Detection And Ranging](https://en.wikipedia.org/wiki/Lidar)                                                |
+| EPSG        | [Geodetic Parameter Dataset](https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset)                       |
+| SIG         | Sistema de información geográfica                                                                                 |
+| GIS         | Geographical information system                                                                                   |
 
 
 ### Definiciones
