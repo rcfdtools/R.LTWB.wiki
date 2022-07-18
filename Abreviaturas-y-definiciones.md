@@ -30,21 +30,22 @@
 
 ### Extensiones y tipos de archivos
 
-| Extensión | Descripción                                                       |
-|-----------|-------------------------------------------------------------------|
-| .shp      | Esri Shapefile vector                                             |
-| .shx      | Esri Shapefile vector index                                       |
-| .dbf      | DBase file                                                        |
-| .prj      | File coordinates projection system                                |
-| .sh       | Shell script for Linux                                            |
-| .hgt      | Shuttle Radar Topography Mission (SRTM) file                      |
-| .mxd      | Esri map document ArcGIS for Desktop                              |
-| .sxd      | Esri scene ArcGIS for Desktop                                     |
-| .qgz      | QGIS map                                                          |
-| .gdb      | Esri geodatabase                                                  |
-| .aprx     | Esri ArcGIS Pro map project                                       |
-| .tif      | GeoTIFF raster file                                               |
-| .ovr      | Raster pyramid                                                    |
-| .xml      | Extensible Markup Language for Application programming interface  |
+| Extensión | Descripción                                                      |
+|-----------|------------------------------------------------------------------|
+| .md       | Markdown file                                                    |
+| .shp      | Esri Shapefile vector                                            |
+| .shx      | Esri Shapefile vector index                                      |
+| .dbf      | DBase file                                                       |
+| .prj      | File coordinates projection system                               |
+| .sh       | Shell script for Linux                                           |
+| .hgt      | Shuttle Radar Topography Mission (SRTM) file                     |
+| .mxd      | Esri map document ArcGIS for Desktop                             |
+| .sxd      | Esri scene ArcGIS for Desktop                                    |
+| .qgz      | QGIS map                                                         |
+| .gdb      | Esri geodatabase                                                 |
+| .aprx     | Esri ArcGIS Pro map project                                      |
+| .tif      | GeoTIFF raster file                                              |
+| .ovr      | Raster pyramid                                                   |
+| .xml      | Extensible Markup Language for Application programming interface |
 
 
