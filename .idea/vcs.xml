@@ -4,5 +4,7 @@
     <mapping directory="" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../R.GISPython" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../R.GISPython.wiki" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../R.TeachingResearchGuide" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../R.TeachingResearchGuide.wiki" vcs="Git" />
   </component>
 </project>
