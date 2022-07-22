@@ -1,4 +1,4 @@
-Crea tu cuenta de usuario en GitHub y marca este repositorio como favorito con la opción `⭐`, de esta forma podrás seguir este proyecto y podrás acceder a la [zona de reporte de fallos y soporte](https://github.com/rcfdtools/R.LTWB/issues).
+Crea tu cuenta de usuario en GitHub y marca este repositorio como favorito con la opción `⭐` o síguenos dando clic en el botón Follow de [rcfdtools](https://github.com/rcfdtools) en GitHub, de esta forma podrás seguir este proyecto y podrás acceder y participar en las discusiones y en la [_zona de reporte de fallos y soporte_](https://github.com/rcfdtools/R.LTWB/issues).
 
 ### Foros de discusión
 
