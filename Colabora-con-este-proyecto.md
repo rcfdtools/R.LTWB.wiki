@@ -2,7 +2,7 @@ Crea tu cuenta de usuario en GitHub y marca este repositorio como favorito con l
 
 ### Foros de discusión
 
-A través de la pestaña _[Discussions](https://github.com/rcfdtools/R.LTWB/discussions)_ localizada en la parte superior de esta ventana, podrás encontrar y participar en los [anuncios o noticias](https://github.com/rcfdtools/R.LTWB/discussions/categories/announcements-noticias) publicados, enviarnos tus [ideas](https://github.com/rcfdtools/R.LTWB/discussions/categories/ideas) para actividades complementarias, ver y participar en las preguntas y respuestas [Q&A](https://github.com/rcfdtools/R.LTWB/discussions/categories/q-a-preguntas-y-respuestas) y realizar [publicaciones generales](https://github.com/rcfdtools/R.LTWB/discussions/categories/general)
+A través de la pestaña _[Discussions](https://github.com/rcfdtools/R.LTWB/discussions)_ localizada en la parte superior de esta ventana, podrás encontrar y participar en los [_anuncios o noticias_](https://github.com/rcfdtools/R.LTWB/discussions/categories/announcements-noticias) publicados, enviarnos tus [_ideas_](https://github.com/rcfdtools/R.LTWB/discussions/categories/ideas) para actividades complementarias, ver y participar en las preguntas y respuestas [_Q&A_](https://github.com/rcfdtools/R.LTWB/discussions/categories/q-a-preguntas-y-respuestas) y realizar [_publicaciones generales_](https://github.com/rcfdtools/R.LTWB/discussions/categories/general)
 
 
 ### Reportar un error o fallo
