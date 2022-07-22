@@ -1,5 +1,9 @@
 Crea tu cuenta de usuario en GitHub y marca este repositorio como favorito con la opción `⭐`, de esta forma podrás seguir este proyecto y podrás acceder a la [zona de reporte de fallos y soporte](https://github.com/rcfdtools/R.LTWB/issues).
 
+### Foros de discusión
+
+A través de la pestaña _[Discussions](https://github.com/rcfdtools/R.LTWB/discussions)_ localizada en la parte superior de esta ventana, podrás encontrar y participar en los [anuncios o noticias](https://github.com/rcfdtools/R.LTWB/discussions/categories/announcements-noticias) publicados, enviarnos tus [ideas](https://github.com/rcfdtools/R.LTWB/discussions/categories/ideas) para actividades complementarias, ver y participar en las preguntas y respuestas [Q&A](https://github.com/rcfdtools/R.LTWB/discussions/categories/q-a-preguntas-y-respuestas) y realizar [publicaciones generales](https://github.com/rcfdtools/R.LTWB/discussions/categories/general)
+
 
 ### Reportar un error o fallo
 Con tu cuenta de usuario y a través de la opción _[Issues](https://github.com/rcfdtools/R.LTWB/issues)_ localizada en la parte superior, reporte errores identificados en la formulación, en los valores de entrada de los casos de estudio utilizados como ejemplo, en la documentación y en general en cualquier elemento. Indique el nombre de la actividad y el link completo del repositorio (p.ej,: _https://github.com/rcfdtools/R.LTWB/tree/main/Section02/Mosaic3D)_. 
