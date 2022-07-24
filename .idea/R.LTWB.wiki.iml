@@ -11,5 +11,7 @@
     <orderEntry type="module" module-name="R.GISPython.wiki" />
     <orderEntry type="module" module-name="R.TeachingResearchGuide" />
     <orderEntry type="module" module-name="R.TeachingResearchGuide.wiki" />
+    <orderEntry type="module" module-name="R.HydroTools" />
+    <orderEntry type="module" module-name="R.HydroTools.wiki" />
   </component>
 </module>
