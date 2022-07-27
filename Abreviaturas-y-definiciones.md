@@ -51,4 +51,5 @@
 | [.pyc](https://fileinfo.com/extension/pyc) | Compiled Python Files                                                           |
 | [.tfw](https://fileinfo.com/extension/tfw) | TIFF world file                                                                 |
 
+$(x+a)^n=\sum_(k=0)^n\of\begin(n\atop k)\ x^k\ a^(n-k)\ 〗$
 
