@@ -51,6 +51,3 @@
 | [.pyc](https://fileinfo.com/extension/pyc) | Compiled Python Files                                                           |
 | [.tfw](https://fileinfo.com/extension/tfw) | TIFF world file                                                                 |
 
-$(x+a)^n$
-
-$x=(-b±√(b^2-4ac))/2a$
