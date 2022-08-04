@@ -3,8 +3,8 @@
 | Abreviatura | Significado                                                                                                                                                          |
 |-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | SO, OS      | [Sistema operativo.](https://en.wikipedia.org/wiki/Operating_system)                                                                                                 |
-| CMD         | [Command o intérprete de comandos del SO.   ](https://en.wikipedia.org/wiki/Cmd.exe)                                                                                 |
-| GUI         | [Graphical user interface. Interfaz gráfica de usuario. ](https://en.wikipedia.org/wiki/Graphical_user_interface)                                                    |
+| CMD         | [Command o intérprete de comandos del SO.](https://en.wikipedia.org/wiki/Cmd.exe)                                                                                 |
+| GUI         | [Graphical user interface. Interfaz gráfica de usuario.](https://en.wikipedia.org/wiki/Graphical_user_interface)                                                    |
 | WMO         | [World Meteorological Organization.](https://public.wmo.int/en)                                                                                                      |
 | OMM         | [Organización Meteorológica Mundial.](https://public.wmo.int/es)                                                                                                     |
 | IDEAM       | [Instituto de Hidrología, Meteorología y Estudios Ambientales - IDEAM](http://www.ideam.gov.co/) de Colombia                                                         |
@@ -18,6 +18,7 @@
 | EPSG        | [Geodetic Parameter Dataset](https://en.wikipedia.org/wiki/EPSG_Geodetic_Parameter_Dataset)                                                                          |
 | SIG         | [Sistema de información geográfica](https://www.esri.com/es-es/what-is-gis/overview)                                                                                 |
 | GIS         | [Geographical information system](https://www.esri.com/en-us/what-is-gis/overview)                                                                                   |
+| m.s.n.m     | Elevación inversa o cota en metros sobre el nivel del mar.                                                                                                           |
 
 
 ### Definiciones
