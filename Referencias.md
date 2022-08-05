@@ -22,6 +22,7 @@ Esta carpeta contiene documentos, artículos y enlaces de referencia relacionado
 * https://github.com/johannesuhl/netcdf2mp4
 * https://pro.arcgis.com/en/pro-app/latest/help/data/imagery/imagery-and-remote-sensing-in-arcgis.htm
 * https://github.com/hgpeterson/PrecipitationExtremes
+* https://towardsdatascience.com/exploratory-data-analysis-8fc1cb20fd15
 
 
 ### Datos climatológicos
